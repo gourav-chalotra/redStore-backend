@@ -1,0 +1,29 @@
+{
+  "name": "shoe_store_project",
+  "version": "1.0.0",
+  "description": "<p>This is a Shoe-Store eCommerce website template using HTML and CSS and JS. In this e-commerce website template design I created Home page of eCommerce website with banner section, some featured categories images, then some featured products with product price, image and rating.</p><p> I also made all products page, single product page, shopping cart page, Account (login and registration) page for this Ecommerce Website template.</p> <br><br>  <h4>Click here to check the website</h4> <h2>https://uakp98.github.io/shoe_store/</h2>",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uakp98/shoe_store.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/uakp98/shoe_store/issues"
+  },
+  "homepage": "https://github.com/uakp98/shoe_store#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.5.0"
+  }
+}
